@@ -1,0 +1,16 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:15px;background:#131921;color:white}
+.navbar input{width:40%;padding:8px}
+.hero{background:#e3e6e6;text-align:center;padding:50px 20px}
+.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;padding:20px}
+.card{background:white;padding:20px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.chart-section{padding:20px}
+.chart{display:flex;gap:20px;height:200px;align-items:flex-end}
+.bar{width:50px;background:#444}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px}
+.product{border:1px solid #ddd;padding:15px;border-radius:8px;text-align:center}
+.btn{background:#febd69;border:none;padding:10px 15px;cursor:pointer}
+.skeleton{height:220px;border-radius:8px;background:linear-gradient(90deg,#eee,#ddd,#eee);background-size:200% 100%;animation:shine 1.5s infinite}
+@keyframes shine{0%{background-position:200%}100%{background-position:-200%}}
+footer{text-align:center;background:#131921;color:white;padding:20px;margin-top:20px}
+@media(max-width:768px){.navbar{flex-wrap:wrap;gap:10px}.navbar input{width:100%}}
